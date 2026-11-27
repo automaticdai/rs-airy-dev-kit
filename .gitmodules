@@ -1,0 +1,6 @@
+[submodule "ws/src/rslidar_sdk"]
+	path = ws/src/rslidar_sdk
+	url = https://github.com/RoboSense-LiDAR/rslidar_sdk.git
+[submodule "ws/src/rslidar_msg"]
+	path = ws/src/rslidar_msg
+	url = https://github.com/RoboSense-LiDAR/rslidar_msg.git
